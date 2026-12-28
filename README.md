@@ -2,6 +2,18 @@
 
 适用于 DeepSeek Harness（DSH）桌面版和 Web 版。可独立安装，无需修改 DSH 源码。
 
+[跳到安装步骤](#安装)
+
+## 运行截图
+
+**按目录查看。** 这次对话共修改了 2 个目录下的 4 个文件。依次展开 `src` 和 `app.js`，可以看到同一文件的 4 次操作，每次都单独记录时间和操作类型。
+
+![DSH 文件修改面板按目录分组，展开 app.js 后可见一次写入、两次编辑和一次补丁](docs/screenshots/by-folder.png)
+
+**按时间追踪。** 切换到「按时间」，输入 `src`，就能看到该目录下的 5 次操作。最新记录排在最上方，可以看出 DSH 在两次修改 `app.js` 之间还写入了 `theme.css`。
+
+![按时间查看并搜索 src，列出 app.js 和 theme.css 的五条操作记录](docs/screenshots/filtered-timeline.png)
+
 ## 安装
 
 1. 打开 DSH 的插件管理页，点击「添加插件」。
