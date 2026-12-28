@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "File activity",
+    "description": "Groups changes by folder and file, with a chronological view for repeated edits. No file contents or diffs are stored."
+  }
+}

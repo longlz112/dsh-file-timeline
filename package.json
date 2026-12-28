@@ -1,0 +1,42 @@
+{
+  "main": "./index.js",
+  "description": "文件修改记录",
+  "name": "dsh-file-timeline",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/longlz112/dsh-file-timeline.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "client.js",
+    "commands.js",
+    "history.js",
+    "index.js",
+    "monitor.js",
+    "cordis.patch.yml",
+    "locale/zh.json",
+    "locale/en.json"
+  ]
+}
